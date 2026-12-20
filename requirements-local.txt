@@ -1,0 +1,4 @@
+# Local development / Docker: production runtime plus the offline Whisper fallback and dev server.
+-r requirements.txt
+uvicorn
+faster-whisper
